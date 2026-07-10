@@ -6,7 +6,7 @@ import 'package:google_generative_ai/google_generative_ai.dart';
 // baked into each request for reliable chatbot behavior.
 // ─────────────────────────────────────────────────────────────────
 class GeminiService {
-  static const _apiKey = "AIzaSyCB7p4MENDrHNUI5TUt-aJLDZjIlAjggWQ";
+  static const _apiKey = "Your API KEY";
 
   // gemini-flash-latest is the active working model for this API key on v1beta
   static final _model = GenerativeModel(
