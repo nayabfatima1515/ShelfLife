@@ -1,0 +1,71 @@
+name: shelflife
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  provider: ^6.0.5
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  flutter_local_notifications: ^17.2.1
+  timezone: ^0.9.4
+  intl: ^0.18.1
+  http: ^1.2.0
+  google_mlkit_text_recognition: ^0.13.0
+  image_picker: ^1.0.7
+
+  # ✅ Gemini AI - v1 API support (supports gemini-1.5-flash-latest)
+  google_generative_ai: ">=0.4.6 <2.0.0"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/appicon.png"
+  remove_alpha_ios: true
+
+flutter_native_splash:
+  color: "#ffffff"
+  image: "assets/appicon.png"
+  android_12:
+    image: "assets/appicon.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/appicon.png
+    - assets/icon.png
+    - assets/veg.png
+    - assets/fruit.png
+    - assets/beans.png
+    - assets/grocery.png
+    - assets/bakery.png
+    - assets/recipe3.png
+    - assets/recipe2.png
+    - assets/recipe1.png
+    - assets/soup.png
+    - assets/tomato.png
+    - assets/pancake.png
+    - assets/milk.png
+    - assets/cabage.png
+    - assets/dairy.png
+    - assets/meat.png
+    - assets/beverages.png
+    - assets/recipi.png
